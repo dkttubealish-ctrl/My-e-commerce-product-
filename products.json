@@ -1,0 +1,99 @@
+
+[
+  {
+    "id": 1,
+    "name": "Smartphone",
+    "category": "Electronics",
+    "price": 15000,
+    "description": "Modern smartphone with a clear display and good camera.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 45000,
+    "description": "Powerful laptop for work, study and business.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "category": "Electronics",
+    "price": 2500,
+    "description": "Comfortable headphones with quality sound.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+  },
+  {
+    "id": 4,
+    "name": "Wrist Watch",
+    "category": "Accessories",
+    "price": 3500,
+    "description": "Stylish wrist watch for everyday use.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+  },
+  {
+    "id": 5,
+    "name": "Backpack",
+    "category": "Fashion",
+    "price": 2200,
+    "description": "Strong and comfortable backpack for school and travel.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+  },
+  {
+    "id": 6,
+    "name": "Men's Shoes",
+    "category": "Fashion",
+    "price": 4000,
+    "description": "Comfortable shoes with a modern design.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+  },
+  {
+    "id": 7,
+    "name": "Women's Handbag",
+    "category": "Fashion",
+    "price": 3200,
+    "description": "Elegant handbag for everyday use.",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    "id": 8,
+    "name": "Sunglasses",
+    "category": "Accessories",
+    "price": 1200,
+    "description": "Fashionable sunglasses for sunny days.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600"
+  },
+  {
+    "id": 9,
+    "name": "Office Chair",
+    "category": "Home",
+    "price": 8500,
+    "description": "Comfortable chair for your home or office.",
+    "image": "https://images.unsplash.com/photo-1505843490701-5be5d1b4d2b1?w=600"
+  },
+  {
+    "id": 10,
+    "name": "Table Lamp",
+    "category": "Home",
+    "price": 1800,
+    "description": "Modern lamp for your bedroom or office.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"
+  },
+  {
+    "id": 11,
+    "name": "Camera",
+    "category": "Electronics",
+    "price": 28000,
+    "description": "Digital camera for photos and videos.",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+  },
+  {
+    "id": 12,
+    "name": "Water Bottle",
+    "category": "Home",
+    "price": 600,
+    "description": "Reusable water bottle for everyday use.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600"
+  }
+]
