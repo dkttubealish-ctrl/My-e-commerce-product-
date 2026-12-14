@@ -96,4 +96,15 @@
     "description": "Comfortable chair for home and office.",
     "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=600"
   }
+
+
+{
+  "id": 13,
+  "name": "Black Sneakers",
+  "category": "Fashion",
+  "price": 3000,
+  "description": "Stylish black sneakers",
+  "image": "images/black-sneakers.jpg"
+}
 ]
+
