@@ -1,0 +1,179 @@
+
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 1800,
+    "description": "Comfortable wireless headphones for everyday listening.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 2500,
+    "description": "Modern smartwatch for daily use.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+  },
+  {
+    "id": 3,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 35000,
+    "description": "Laptop for work, study and business.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+  },
+  {
+    "id": 4,
+    "name": "Mobile Phone",
+    "category": "Electronics",
+    "price": 18000,
+    "description": "A modern smartphone for communication.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "id": 5,
+    "name": "Men's Fashion Shirt",
+    "category": "Fashion",
+    "price": 1200,
+    "description": "Stylish shirt for everyday fashion.",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600"
+  },
+  {
+    "id": 6,
+    "name": "Women's Handbag",
+    "category": "Fashion",
+    "price": 2200,
+    "description": "Elegant handbag for everyday use.",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    "id": 7,
+    "name": "Sports Shoes",
+    "category": "Fashion",
+    "price": 3000,
+    "description": "Comfortable shoes for walking and exercise.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+  },
+  {
+    "id": 8,
+    "name": "Sunglasses",
+    "category": "Accessories",
+    "price": 900,
+    "description": "Fashion sunglasses for sunny days.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600"
+  },
+  {
+    "id": 9,
+    "name": "Wrist Watch",
+    "category": "Accessories",
+    "price": 1600,
+    "description": "Classic wristwatch design.",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600"
+  },
+  {
+    "id": 10,
+    "name": "Backpack",
+    "category": "Accessories",
+    "price": 1400,
+    "description": "Useful backpack for school and travel.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+  },
+  {
+    "id": 11,
+    "name": "Table Lamp",
+    "category": "Home",
+    "price": 1100,
+    "description": "Modern lamp for your home or office.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"
+  },
+  {
+    "id": 12,
+    "name": "Home Chair",
+    "category": "Home",
+    "price": 4500,
+    "description": "Comfortable chair for home and office.",
+    "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=600"
+  },
+  {
+    "id": 13,
+    "name": "Classic Black Sneakers",
+    "category": "Shoes",
+    "price": 3000,
+    "description": "Stylish black sneakers for everyday wear.",
+    "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600"
+  },
+  {
+    "id": 14,
+    "name": "Blue Women's Dress",
+    "category": "Women's Fashion",
+    "price": 2500,
+    "description": "Elegant blue dress for casual and special occasions.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600"
+  },
+  {
+    "id": 15,
+    "name": "Pink Women's Dress",
+    "category": "Women's Fashion",
+    "price": 2500,
+    "description": "Beautiful pink dress with a stylish design.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600"
+  },
+  {
+    "id": 16,
+    "name": "Black Trousers",
+    "category": "Women's Fashion",
+    "price": 1800,
+    "description": "Comfortable and fashionable black trousers.",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600"
+  },
+  {
+    "id": 17,
+    "name": "Beige Clogs",
+    "category": "Shoes",
+    "price": 2200,
+    "description": "Comfortable beige clogs for everyday use.",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600"
+  },
+  {
+    "id": 18,
+    "name": "Black Tailored Trousers",
+    "category": "Women's Fashion",
+    "price": 2000,
+    "description": "Smart black trousers for a modern look.",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600"
+  },
+  {
+    "id": 19,
+    "name": "Pink Two-Piece Outfit",
+    "category": "Women's Fashion",
+    "price": 3500,
+    "description": "Matching pink two-piece outfit.",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600"
+  },
+  {
+    "id": 20,
+    "name": "Laptop Collection",
+    "category": "Electronics",
+    "price": 35000,
+    "description": "Laptop collection for work, study and business.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"
+  },
+  {
+    "id": 21,
+    "name": "HP Laptop",
+    "category": "Electronics",
+    "price": 45000,
+    "description": "HP laptop for productivity, education and business.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+  },
+  {
+    "id": 22,
+    "name": "Black Long Cardigan",
+    "category": "Women's Fashion",
+    "price": 2800,
+    "description": "Stylish long black cardigan for everyday outfits.",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600"
+  }
+]
