@@ -1,0 +1,35 @@
+
+[
+  {
+    "id": 1,
+    "name": "Smart Phone",
+    "category": "Electronics",
+    "price": 15000,
+    "description": "Modern smartphone",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 45000,
+    "description": "Laptop for work and study",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+  },
+  {
+    "id": 3,
+    "name": "Fashion Shoes",
+    "category": "Fashion",
+    "price": 2500,
+    "description": "Beautiful shoes",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+  },
+  {
+    "id": 4,
+    "name": "Wrist Watch",
+    "category": "Accessories",
+    "price": 1800,
+    "description": "Beautiful wrist watch",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+  }
+]
