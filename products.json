@@ -32,4 +32,141 @@
     "description": "Beautiful wrist watch",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
   }
+
+,
+{
+  "id": 5,
+  "name": "Men's T-Shirt",
+  "category": "Fashion",
+  "price": 1200,
+  "description": "Comfortable cotton T-shirt",
+  "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+},
+{
+  "id": 6,
+  "name": "Ladies Handbag",
+  "category": "Fashion",
+  "price": 2800,
+  "description": "Beautiful ladies handbag",
+  "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+},
+{
+  "id": 7,
+  "name": "Digital Camera",
+  "category": "Electronics",
+  "price": 12000,
+  "description": "High quality digital camera",
+  "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"
+},
+{
+  "id": 8,
+  "name": "Backpack",
+  "category": "Accessories",
+  "price": 2200,
+  "description": "Quality everyday backpack",
+  "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+},
+{
+  "id": 9,
+  "name": "Headphones",
+  "category": "Electronics",
+  "price": 3500,
+  "description": "Wireless music headphones",
+  "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+},
+{
+  "id": 10,
+  "name": "Sunglasses",
+  "category": "Accessories",
+  "price": 900,
+  "description": "Modern stylish sunglasses",
+  "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
+},
+{
+  "id": 11,
+  "name": "Office Chair",
+  "category": "Home",
+  "price": 6500,
+  "description": "Comfortable office chair",
+  "image": "https://images.unsplash.com/photo-1505843490701-5be5d0b6e6e8?w=500"
+},
+{
+  "id": 12,
+  "name": "Sports Shoes",
+  "category": "Fashion",
+  "price": 3200,
+  "description": "Comfortable sports shoes",
+  "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500"
+}
+
+
+
+
+
+,
+{
+  "id": 5,
+  "name": "Men's T-Shirt",
+  "category": "Fashion",
+  "price": 1200,
+  "description": "Comfortable cotton T-shirt",
+  "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+},
+{
+  "id": 6,
+  "name": "Ladies Handbag",
+  "category": "Fashion",
+  "price": 2800,
+  "description": "Beautiful ladies handbag",
+  "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+},
+{
+  "id": 7,
+  "name": "Digital Camera",
+  "category": "Electronics",
+  "price": 12000,
+  "description": "High quality digital camera",
+  "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"
+},
+{
+  "id": 8,
+  "name": "Backpack",
+  "category": "Accessories",
+  "price": 2200,
+  "description": "Quality everyday backpack",
+  "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+},
+{
+  "id": 9,
+  "name": "Headphones",
+  "category": "Electronics",
+  "price": 3500,
+  "description": "Wireless music headphones",
+  "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+},
+{
+  "id": 10,
+  "name": "Sunglasses",
+  "category": "Accessories",
+  "price": 900,
+  "description": "Modern stylish sunglasses",
+  "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
+},
+{
+  "id": 11,
+  "name": "Office Chair",
+  "category": "Home",
+  "price": 6500,
+  "description": "Comfortable office chair",
+  "image": "https://images.unsplash.com/photo-1505843490701-5be5d0b6e6e8?w=500"
+},
+{
+  "id": 12,
+  "name": "Sports Shoes",
+  "category": "Fashion",
+  "price": 3200,
+  "description": "Comfortable sports shoes",
+  "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500"
+}
+
 ]
