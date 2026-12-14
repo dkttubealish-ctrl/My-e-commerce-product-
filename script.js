@@ -117,6 +117,14 @@ function displayCategories() {
   const names = [
     "All",
     ...new Set(products.map(product => product.category))
+{
+  id: 10,
+  name: "New Product",
+  category: "Electronics",
+  price: 5000,
+  description: "Write product details here.",
+  image: "YOUR_PRODUCT_IMAGE_URL"
+},
   ];
 
   categories.innerHTML = names.map(name => `
