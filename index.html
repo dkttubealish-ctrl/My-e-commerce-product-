@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MY E-COMMERCE PRODUCT</title>
+  <meta name="description" content="Shop electronics, fashion, accessories and more at MY E-COMMERCE PRODUCT.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>MY E-COMMERCE PRODUCT</h1>
+      <p>Your online marketplace for everything!</p>
+      <button id="cart-button">
+        🛒 My Cart (<span id="cart-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Welcome to Our Online Store</h2>
+      <p>Discover amazing products at affordable prices.</p>
+      <a href="#products" class="shop-button">Shop Now</a>
+    </div>
+  </section>
+
+  <main id="products">
+    <h2>Our Products</h2>
+    <p class="subtitle">Find the products you love.</p>
+
+    <input
+      type="search"
+      id="search"
+      placeholder="Search for products..."
+    >
+
+    <div id="categories"></div>
+
+    <div id="product-list" class="products"></div>
+  </main>
+
+  <section id="about">
+    <h2>About Our Store</h2>
+    <p>
+      MY E-COMMERCE PRODUCT is an online marketplace
+      where you can discover electronics, fashion,
+      accessories and many other products.
+    </p>
+    <p>We are happy to serve you!</p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have a question or want to order? Contact us!</p>
+
+    <div class="contact-details">
+
+      <a class="whatsapp"
+         href="https://wa.me/251940616683"
+         target="_blank">
+        💬 Contact us on WhatsApp
+      </a>
+
+      <a href="tel:+251940616683">
+        📞 Call: 0940616683
+      </a>
+
+      <a href="mailto:Dkttubealish@gmail.com">
+        📧 Dkttubealish@gmail.com
+      </a>
+
+      <a class="telegram"
+         href="https://t.me/freethinkerfirst"
+         target="_blank">
+        ✈️ Contact us on Telegram
+      </a>
+
+      <a class="facebook"
+         href="https://facebook.com/"
+         target="_blank">
+        📘 Facebook
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 MY E-COMMERCE PRODUCT</p>
+    <p>All Rights Reserved.</p>
+  </footer>
+
+  <!-- SHOPPING CART -->
+  <div id="cart-panel" class="cart-panel hidden">
+    <button id="close-cart" class="close-button">✖ Close</button>
+
+    <h2>Your Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: <span id="cart-total">0</span> ETB</h3>
+
+    <button id="order-button" class="order-button">
+      Order on WhatsApp
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
