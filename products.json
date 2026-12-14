@@ -4,7 +4,7 @@
     "id": 1,
     "name": "Wireless Headphones",
     "category": "Electronics",
-    "price": 1800,
+    "price": 2000,
     "description": "Comfortable wireless headphones for everyday listening.",
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
   },
@@ -12,7 +12,7 @@
     "id": 2,
     "name": "Smart Watch",
     "category": "Electronics",
-    "price": 2500,
+    "price": 5500,
     "description": "Modern smartwatch for daily use.",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
   },
@@ -20,7 +20,7 @@
     "id": 3,
     "name": "Laptop",
     "category": "Electronics",
-    "price": 35000,
+    "price": 50000,
     "description": "Laptop for work, study and business.",
     "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
   },
@@ -28,7 +28,7 @@
     "id": 4,
     "name": "Mobile Phone",
     "category": "Electronics",
-    "price": 18000,
+    "price": 20000,
     "description": "A modern smartphone for communication.",
     "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
   },
@@ -44,7 +44,7 @@
     "id": 6,
     "name": "Women's Handbag",
     "category": "Fashion",
-    "price": 2200,
+    "price": 3000,
     "description": "Elegant handbag for everyday use.",
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
   },
@@ -60,7 +60,7 @@
     "id": 8,
     "name": "Sunglasses",
     "category": "Accessories",
-    "price": 900,
+    "price": 1000,
     "description": "Fashion sunglasses for sunny days.",
     "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600"
   },
@@ -92,7 +92,7 @@
     "id": 12,
     "name": "Home Chair",
     "category": "Home",
-    "price": 4500,
+    "price": 3000,
     "description": "Comfortable chair for home and office.",
     "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=600"
   },
@@ -100,7 +100,7 @@
     "id": 13,
     "name": "Classic Black Sneakers",
     "category": "Shoes",
-    "price": 3000,
+    "price": 2000,
     "description": "Stylish black sneakers for everyday wear.",
     "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600"
   },
@@ -124,7 +124,7 @@
     "id": 16,
     "name": "Black Trousers",
     "category": "Women's Fashion",
-    "price": 1800,
+    "price": 2000,
     "description": "Comfortable and fashionable black trousers.",
     "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600"
   },
@@ -156,7 +156,7 @@
     "id": 20,
     "name": "Laptop Collection",
     "category": "Electronics",
-    "price": 35000,
+    "price": 50000,
     "description": "Laptop collection for work, study and business.",
     "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"
   },
@@ -164,7 +164,7 @@
     "id": 21,
     "name": "HP Laptop",
     "category": "Electronics",
-    "price": 45000,
+    "price": 50000,
     "description": "HP laptop for productivity, education and business.",
     "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
   },
