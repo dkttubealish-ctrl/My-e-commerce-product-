@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop electronics, fashion, accessories and home products.">
+  <title>MY E-COMMERCE PRODUCT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div>
+    <h1>MY E-COMMERCE PRODUCT</h1>
+    <p>Your online marketplace for everything!</p>
+  </div>
+  <div class="header-actions">
+    <button id="cart-button">🛒 Cart (<span id="cart-count">0</span>)</button>
+    <button id="admin-button" class="admin-button">Admin</button>
+  </div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <span class="eyebrow">WELCOME TO OUR STORE</span>
+    <h2>Find Everything You Love</h2>
+    <p>Discover quality products at affordable prices.</p>
+    <a href="#products" class="primary-link">Shop Now</a>
+  </div>
+</section>
+
+<main id="products" class="store-section">
+  <div class="section-heading">
+    <h2>Explore Our Products</h2>
+    <p>Choose your favourite products.</p>
+  </div>
+
+  <input id="search" type="search"
+    placeholder="Search products...">
+
+  <div id="categories" class="categories"></div>
+
+  <p id="loading">Loading products...</p>
+  <div id="product-list" class="products"></div>
+</main>
+
+<section id="about" class="content-section">
+  <h2>About Our Store</h2>
+  <p>
+    Welcome to MY E-COMMERCE PRODUCT.
+    We offer electronics, fashion, accessories,
+    home products and much more.
+  </p>
+</section>
+
+<section id="contact" class="content-section">
+  <h2>Contact Us</h2>
+  <p>We are happy to help you!</p>
+  <div class="contact-details">
+    <a href="https://wa.me/251940616683" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="tel:+251940616683">📞 0940616683</a>
+    <a href="mailto:Dkttubealish@gmail.com">📧 Email</a>
+    <a href="https://t.me/freethinkerfirst" target="_blank" rel="noopener">✈️ Telegram</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 MY E-COMMERCE PRODUCT</p>
+  <p>All Rights Reserved.</p>
+</footer>
+
+<!-- SHOPPING CART -->
+<div id="cart-panel" class="side-panel">
+  <div class="panel-heading">
+    <h2>🛒 Shopping Cart</h2>
+    <button id="close-cart" class="close-button">✕</button>
+  </div>
+  <div id="cart-items"></div>
+  <div class="cart-summary">
+    <h3>Total: <span id="cart-total">0 ETB</span></h3>
+    <button id="checkout-button" class="full-button">
+      Proceed to Checkout
+    </button>
+  </div>
+</div>
+
+<!-- CHECKOUT -->
+<div id="checkout-panel" class="modal">
+  <div class="modal-box">
+    <button id="close-checkout" class="close-button">✕</button>
+    <h2>Customer Checkout</h2>
+
+    <form id="checkout-form">
+      <label>Full Name</label>
+      <input id="customer-name" required
+        placeholder="Your full name">
+
+      <label>Phone Number</label>
+      <input id="customer-phone" type="tel" required
+        placeholder="Your phone number">
+
+      <label>Delivery Address</label>
+      <textarea id="customer-address" required
+        placeholder="Your delivery address"></textarea>
+
+      <label>Payment Method</label>
+      <select id="payment-method" required>
+        <option value="">Choose payment method</option>
+        <option>Cash on Delivery</option>
+        <option>Bank Transfer - confirm with seller</option>
+      </select>
+
+      <button type="submit" class="full-button">
+        Send Order on WhatsApp
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div id="admin-panel" class="modal">
+  <div class="modal-box admin-box">
+    <button id="close-admin" class="close-button">✕</button>
+    <h2>Store Admin Dashboard</h2>
+    <p class="notice">
+      Demo dashboard: products are saved in this browser only.
+    </p>
+
+    <h3>Add New Product</h3>
+    <form id="product-form">
+      <label>Product Name</label>
+      <input id="new-name" required placeholder="Product name">
+
+      <label>Category</label>
+      <select id="new-category" required>
+        <option value="">Choose category</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Accessories</option>
+        <option>Home</option>
+        <option>Other</option>
+      </select>
+
+      <label>Price (ETB)</label>
+      <input id="new-price" type="number" min="1" required
+        placeholder="Enter price">
+
+      <label>Product Image URL</label>
+      <input id="new-image" type="url" required
+        placeholder="https://example.com/image.jpg">
+
+      <label>Description</label>
+      <textarea id="new-description" required
+        placeholder="Describe your product"></textarea>
+
+      <button type="submit" class="full-button">
+        Add Product
+      </button>
+    </form>
+
+    <h3>Manage Products</h3>
+    <div id="admin-products"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
