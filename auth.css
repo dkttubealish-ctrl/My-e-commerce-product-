@@ -1,0 +1,226 @@
+
+/* GENERAL SETTINGS */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.auth-header {
+  background: #172554;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* MAIN CONTAINER */
+.auth-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 0 15px;
+  flex: 1;
+}
+
+.auth-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h1 {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 10px;
+  color: #172554;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* FORMS */
+form {
+  margin-top: 20px;
+}
+
+form h2,
+#accountSection h2 {
+  font-size: 20px;
+  margin-bottom: 18px;
+  color: #172554;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #ccd2df;
+  border-radius: 7px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.text-button {
+  background: transparent;
+  color: #2563eb;
+  margin-top: 12px;
+}
+
+.text-button:hover {
+  background: #eff6ff;
+}
+
+.separator {
+  text-align: center;
+  color: #999;
+  margin: 25px 0;
+  font-weight: bold;
+}
+
+/* MESSAGES */
+.message {
+  display: none;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.message.success {
+  display: block;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.message.error {
+  display: block;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.message.info {
+  display: block;
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+/* ACCOUNT SECTION */
+#accountSection {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+}
+
+#accountSection p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+#verificationStatus {
+  color: #555;
+  font-size: 14px;
+}
+
+.logout-button {
+  background: #dc2626;
+  margin-top: 12px;
+}
+
+.logout-button:hover {
+  background: #b91c1c;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 13px;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .auth-container {
+    margin: 20px auto;
+  }
+
+  .auth-card {
+    padding: 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 23px;
+  }
+
+  .auth-header {
+    padding: 15px 5%;
+  }
+}
